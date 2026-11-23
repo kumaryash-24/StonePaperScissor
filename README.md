@@ -6,7 +6,7 @@ Welcome to the **Rock Paper Scissors** game! A fun and interactive web-based gam
 
 ## 🚀 Features
      
-- 🎨 **Attractive UI** with a simple and engaging design
+- 🎨 **Attractive UI** with a simple and engaging design   
 - 🖱️ **Click-based selection** for easy gameplay
 - 🔄 **Real-time score updates**
 - 🖥️ **Responsive design** for a seamless experience on all devices
