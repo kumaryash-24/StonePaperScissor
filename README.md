@@ -2,8 +2,7 @@
 
 Welcome to the **Rock Paper Scissors** game! A fun and interactive web-based game where you can challenge the computer and test your luck. 🎉
 
-_Last updated: 2026-12-20._
-
+_Last updated: 2026-12-21._
 
 
 ## 🚀 Features
